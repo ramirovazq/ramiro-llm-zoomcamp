@@ -1,0 +1,501 @@
+question,answer_agent,answer_orig,tool_calls,cost,document
+Can I still join the course if I just found out about it?,"Yes — you can still join the course even if you just found out about it.
+
+If you want a certificate, make sure to submit your project while submissions are still being accepted.","Yes, but if you want to receive a certificate, you need to submit your project while we’re still accepting submissions.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""join course late found out about it late registration enrollment can I still join\""}""}]",0.00094725,74eb249bbf
+Is it too late to start the course now?,"No — it’s not too late to start. You can start whenever you want, and the videos plus GitHub materials are available.
+
+A couple of notes:
+- Deadlines are listed on the course management platform.
+- You can still work through the materials at your own pace.
+- If a homework form is still open, you can submit even if the posted deadline has passed; once the form closes, late submissions aren’t accepted.
+
+If you want, I can also help you figure out the best way to catch up quickly.","Yes, but if you want to receive a certificate, you need to submit your project while we’re still accepting submissions.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""too late to start the course now late start enrollment start course anytime deadline\""}""}]",0.00150525,74eb249bbf
+"If I join late, can I still get a certificate?","Yes — you can still join late, but to get a certificate you must submit your project while the course is still accepting submissions.
+
+In short: you can follow along in self-paced mode, but the certificate requires finishing the capstone/project and peer reviews during a live cohort.","Yes, but if you want to receive a certificate, you need to submit your project while we’re still accepting submissions.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""late join certificate attendance certificate late enrollment\""}""}]",0.001044,74eb249bbf
+Do I need to submit my project before submissions close to get a certificate?,"Yes. To get a certificate, you need to submit your capstone project while the course is still accepting submissions, and you also need to complete the required peer reviews.
+
+So if submissions have already closed, you won’t be able to submit for that cohort’s certificate.","Yes, but if you want to receive a certificate, you need to submit your project while we’re still accepting submissions.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""certificate project submission before submissions close deadline project certificate\""}""}]",0.00116625,74eb249bbf
+What should I do if I want the certificate after joining the course late?,"If you join late, you can still get the certificate, but only if you finish the course with a **live cohort**. You need to complete the **capstone project** and the required **peer reviews** while the cohort is still accepting submissions.
+
+A few key points:
+- **Self-paced study alone is not enough** for the certificate.
+- **Homework is not required** for the certificate.
+- If you’re late, you can work through the materials and prepare your project, but you must submit it during an active cohort window.
+- Make sure the **name in your course profile** is the one you want on the certificate.
+
+If you want, I can also explain what counts as the “live cohort” window.","Yes, but if you want to receive a certificate, you need to submit your project while we’re still accepting submissions.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""certificate after joining the course late late joining certificate enrollment after start FAQ\""}""}]",0.001548,74eb249bbf
+Do I actually need to wait for a confirmation email before starting the LLM Zoomcamp?,"No — you don’t need to wait for the confirmation email. You’re accepted, and you can start learning and submitting homework as soon as the course materials are available and the submission form is open. Registration is mainly just to gauge interest.",You don't need it. You're accepted. You can also just start learning and submitting homework (while the form is open) without registering. It is not checked against any registered list. Registration is just to gauge interest before the start date.,"[{""name"": ""search"", ""arguments"": ""{\""query\"":\""confirmation email before starting LLM Zoomcamp start without waiting confirmation email\""}""}]",0.0011580,977bf7786c
+"If I registered for the course, how do I know whether I’m accepted or not?","If you registered for the course, you’re accepted — no separate confirmation is needed.
+
+You can just start learning and submit homework while the form is open. Registration is only used to gauge interest before the start date, and it’s not checked against a registered list.",You don't need it. You're accepted. You can also just start learning and submitting homework (while the form is open) without registering. It is not checked against any registered list. Registration is just to gauge interest before the start date.,"[{""name"": ""search"", ""arguments"": ""{\""query\"":\""registered for the course accepted or not how do I know whether I'm accepted\""}""}]",0.00124575,977bf7786c
+Can I begin learning and turning in homework even if I never signed up through the form?,"Yes — you can start learning and submit homework even if you never signed up through the form.
+
+The FAQ says registration is **not required** and is **not checked against a registered list**. It’s mainly just to gauge interest before the start date. As long as the homework submission form is open, you can work on and turn in homework.",You don't need it. You're accepted. You can also just start learning and submitting homework (while the form is open) without registering. It is not checked against any registered list. Registration is just to gauge interest before the start date.,"[{""name"": ""search"", ""arguments"": ""{\""query\"":\""begin learning turning in homework never signed up through the form registration form enrollment homework without signing up\""}""}]",0.00125775,977bf7786c
+Is there some kind of student list that homework submissions get checked against?,"No — homework submissions are **not checked against any registered student list**.
+
+According to the FAQ, you can start learning and submitting homework as long as the form is open, and **registration is not required** for that; it’s only used to gauge interest.",You don't need it. You're accepted. You can also just start learning and submitting homework (while the form is open) without registering. It is not checked against any registered list. Registration is just to gauge interest before the start date.,"[{""name"": ""search"", ""arguments"": ""{\""query\"":\""student list homework submissions checked against roster submissions course enrollment FAQ\""}""}]",0.001068,977bf7786c
+What is the point of the registration form if it isn’t required to join the course?,The registration form is mainly there to **gauge interest before the course starts**. You **don’t need to be on a registered list to join** — you can just start learning and submit homework as long as the submission form is open.,You don't need it. You're accepted. You can also just start learning and submitting homework (while the form is open) without registering. It is not checked against any registered list. Registration is just to gauge interest before the start date.,"[{""name"": ""search"", ""arguments"": ""{\""query\"":\""registration form not required to join the course point of the registration form\""}""}]",0.001071,977bf7786c
+How do students join the Office Hours or live workshop if the Zoom link isn’t shared publicly?,"Students don’t use the private Zoom link directly.
+
+For Office Hours or live workshop sessions:
+- **Students join via YouTube Live**
+- **Questions are submitted through Slido** (the link is pinned in chat when the session is live)
+- The **video link is posted in the announcements channel on Telegram and Slack** before the session starts
+- You can also watch on the **DataTalksClub YouTube channel**
+
+So if the Zoom link isn’t public, that’s expected — it’s only shared with instructors/presenters/TAs.","The zoom link is only published to instructors/presenters/TAs.
+
+Students participate via YouTube Live and submit questions to Slido (link is pinned in the chat when live). The video URL should be posted in the [announcements channel on Telegram and Slack](https://t.me/dezoomcamp) before it begins. You can also watch live on the DataTalksClub [YouTube Channel](https://www.youtube.com/c/DataTalksClub).
+
+Don’t post questions in chat as they may be missed if the room is very active.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""Office Hours live workshop Zoom link not shared publicly how do students join\""}""}]",0.00144825,489dd1c9d9
+Where can I find the live stream link for an Office Hours session before it starts?,"The zoom link itself is only shared with instructors/presenters/TAs, not students.
+
+For students, the live stream link is usually posted **before the session starts** in the **announcements channel on Telegram and Slack**. You can also watch it live on the **DataTalksClub YouTube channel**.
+
+If the session is live, the Slido link is typically pinned in the chat for questions.","The zoom link is only published to instructors/presenters/TAs.
+
+Students participate via YouTube Live and submit questions to Slido (link is pinned in the chat when live). The video URL should be posted in the [announcements channel on Telegram and Slack](https://t.me/dezoomcamp) before it begins. You can also watch live on the DataTalksClub [YouTube Channel](https://www.youtube.com/c/DataTalksClub).
+
+Don’t post questions in chat as they may be missed if the room is very active.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""live stream link Office Hours session before it starts\""}""}]",0.00130725,489dd1c9d9
+"If I’m a student, do I need the Zoom URL for the live sessions, or is there another way to watch and ask questions?","No — students do **not** need the Zoom URL.
+
+For live sessions, the **Zoom link is only for instructors/presenters/TAs**. As a student, you should:
+
+- **Watch on YouTube Live**
+- **Ask questions in Slido**  
+  - The Slido link is usually pinned in the live chat
+- Check the **announcements channel on Telegram/Slack** for the livestream link before it starts
+
+Also, don’t post questions in chat, since they can be missed if the room is busy.","The zoom link is only published to instructors/presenters/TAs.
+
+Students participate via YouTube Live and submit questions to Slido (link is pinned in the chat when live). The video URL should be posted in the [announcements channel on Telegram and Slack](https://t.me/dezoomcamp) before it begins. You can also watch live on the DataTalksClub [YouTube Channel](https://www.youtube.com/c/DataTalksClub).
+
+Don’t post questions in chat as they may be missed if the room is very active.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""student live sessions Zoom URL watch ask questions alternative to Zoom URL live sessions\""}""}]",0.0016605,489dd1c9d9
+"Should I use chat to ask questions during Office Hours, or is there a better place to submit them?","For Office Hours/live sessions, **don’t use the chat for questions** if you can avoid it — questions are better submitted in **Slido**, and the link is usually **pinned in the chat when the session is live**.
+
+The FAQ says:
+- Students join via **YouTube Live**
+- Submit questions to **Slido**
+- **Don’t post questions in chat**, since they may be missed
+
+If you’re stuck outside of a live session, the FAQ also recommends asking in **Slack** and following the course’s question-asking guidelines.","The zoom link is only published to instructors/presenters/TAs.
+
+Students participate via YouTube Live and submit questions to Slido (link is pinned in the chat when live). The video URL should be posted in the [announcements channel on Telegram and Slack](https://t.me/dezoomcamp) before it begins. You can also watch live on the DataTalksClub [YouTube Channel](https://www.youtube.com/c/DataTalksClub).
+
+Don’t post questions in chat as they may be missed if the room is very active.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""chat during Office Hours ask questions better place submit them\""}""}]",0.00141825,489dd1c9d9
+Which channel or platform should I check for the live video link and question link during workshop sessions?,"For workshop sessions, check the **announcements channel on Telegram and Slack** for the live video link.
+
+For questions during the live session, use **Slido** — the link is usually **pinned in the chat when the session is live**.
+
+Also, you can watch the stream on the **DataTalksClub YouTube channel**.","The zoom link is only published to instructors/presenters/TAs.
+
+Students participate via YouTube Live and submit questions to Slido (link is pinned in the chat when live). The video URL should be posted in the [announcements channel on Telegram and Slack](https://t.me/dezoomcamp) before it begins. You can also watch live on the DataTalksClub [YouTube Channel](https://www.youtube.com/c/DataTalksClub).
+
+Don’t post questions in chat as they may be missed if the room is very active.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""live video link question link workshop sessions channel platform\""}""}]",0.0012210,489dd1c9d9
+Where should I begin if I want to follow the course the right way?,"Start with these three resources:
+
+1. The [LLM Zoomcamp docs](/docs/courses/llm-zoomcamp/)
+2. The [general Zoomcamp logistics docs](/docs/courses/zoomcamp-logistics/)
+3. The [LLM Zoomcamp GitHub repository](https://github.com/DataTalksClub/llm-zoomcamp)
+
+A good workflow is:
+
+- Watch the lesson videos
+- Work through the lesson notebooks/code
+- Read the homework instructions on GitHub
+- Submit your homework on the course platform before the deadline
+
+You can start whenever you want — the materials are available even if you’re following self-paced.","Start with the [LLM Zoomcamp docs](/docs/courses/llm-zoomcamp/), the [general Zoomcamp logistics docs](/docs/courses/zoomcamp-logistics/), and the [LLM Zoomcamp GitHub repository](https://github.com/DataTalksClub/llm-zoomcamp).
+
+You can start whenever you want. The videos and GitHub materials are available, and the deadlines are listed in the [course management platform](https://datatalks.club/courses/llm-zoomcamp).
+
+A typical workflow is:
+
+1. Watch the lesson videos.
+2. Work through the lesson notebooks/code.
+3. Read the homework instructions on GitHub.
+4. Submit answers through the course platform before the deadline.
+
+Homework is similar to the lesson flow, but uses a different dataset or slightly different task.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""begin follow the course right way start where should I begin\""}""}]",0.00156675,04919992b3
+"What’s the usual weekly routine for this course, from videos to homework?","A typical weekly workflow for this course is:
+
+1. Watch the lesson videos.
+2. Work through the lesson notebooks/code.
+3. Read the homework instructions on GitHub.
+4. Submit your answers on the course platform before the deadline.
+
+A couple of useful notes:
+- The GitHub repo is the main place to follow for lessons and homework materials.
+- Deadlines are listed on the course management platform.
+- Homework can use a different dataset or slightly different task than the lesson material.
+
+If you want, I can also point you to the main course repo and docs structure.","Start with the [LLM Zoomcamp docs](/docs/courses/llm-zoomcamp/), the [general Zoomcamp logistics docs](/docs/courses/zoomcamp-logistics/), and the [LLM Zoomcamp GitHub repository](https://github.com/DataTalksClub/llm-zoomcamp).
+
+You can start whenever you want. The videos and GitHub materials are available, and the deadlines are listed in the [course management platform](https://datatalks.club/courses/llm-zoomcamp).
+
+A typical workflow is:
+
+1. Watch the lesson videos.
+2. Work through the lesson notebooks/code.
+3. Read the homework instructions on GitHub.
+4. Submit answers through the course platform before the deadline.
+
+Homework is similar to the lesson flow, but uses a different dataset or slightly different task.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""weekly routine videos homework course schedule weekly routine\""}""}]",0.001488,04919992b3
+"Do I have to start at a fixed time, or can I jump in whenever I want?","You can start whenever you want — there isn’t a fixed start time. The course videos and GitHub materials are available, and you can work through them at your own pace. Just make sure to submit homework before the listed deadlines in the course platform.","Start with the [LLM Zoomcamp docs](/docs/courses/llm-zoomcamp/), the [general Zoomcamp logistics docs](/docs/courses/zoomcamp-logistics/), and the [LLM Zoomcamp GitHub repository](https://github.com/DataTalksClub/llm-zoomcamp).
+
+You can start whenever you want. The videos and GitHub materials are available, and the deadlines are listed in the [course management platform](https://datatalks.club/courses/llm-zoomcamp).
+
+A typical workflow is:
+
+1. Watch the lesson videos.
+2. Work through the lesson notebooks/code.
+3. Read the homework instructions on GitHub.
+4. Submit answers through the course platform before the deadline.
+
+Homework is similar to the lesson flow, but uses a different dataset or slightly different task.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""fixed start time jump in whenever want course start anytime asynchronous fixed schedule\""}""}]",0.0014175,04919992b3
+Where do I find the deadlines and official course materials for this class?,"The deadlines are listed on the course management platform:
+
+- **LLM Zoomcamp course management platform:** https://datatalks.club/courses/llm-zoomcamp
+
+For official course materials, use:
+
+- **LLM Zoomcamp docs:** /docs/courses/llm-zoomcamp/
+- **LLM Zoomcamp GitHub repo:** https://github.com/DataTalksClub/llm-zoomcamp
+
+A typical workflow is to watch the lesson videos, go through the notebooks/code, read the homework instructions on GitHub, and submit through the course platform before the deadline.","Start with the [LLM Zoomcamp docs](/docs/courses/llm-zoomcamp/), the [general Zoomcamp logistics docs](/docs/courses/zoomcamp-logistics/), and the [LLM Zoomcamp GitHub repository](https://github.com/DataTalksClub/llm-zoomcamp).
+
+You can start whenever you want. The videos and GitHub materials are available, and the deadlines are listed in the [course management platform](https://datatalks.club/courses/llm-zoomcamp).
+
+A typical workflow is:
+
+1. Watch the lesson videos.
+2. Work through the lesson notebooks/code.
+3. Read the homework instructions on GitHub.
+4. Submit answers through the course platform before the deadline.
+
+Homework is similar to the lesson flow, but uses a different dataset or slightly different task.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""deadlines official course materials where to find course website syllabus schedule materials\""}""}]",0.001452,04919992b3
+How is the homework different from the lesson notebooks and code examples?,"The homework generally follows the same ideas as the lesson notebooks and code examples, but it is not the same exact task.
+
+In particular, homework often:
+- uses a different dataset, or
+- asks you to apply the same method in a slightly different way.
+
+So the lesson materials are there to teach the workflow, and the homework checks that you can use that workflow on a new problem.
+
+If you want, I can also point you to the specific homework instructions for your module.","Start with the [LLM Zoomcamp docs](/docs/courses/llm-zoomcamp/), the [general Zoomcamp logistics docs](/docs/courses/zoomcamp-logistics/), and the [LLM Zoomcamp GitHub repository](https://github.com/DataTalksClub/llm-zoomcamp).
+
+You can start whenever you want. The videos and GitHub materials are available, and the deadlines are listed in the [course management platform](https://datatalks.club/courses/llm-zoomcamp).
+
+A typical workflow is:
+
+1. Watch the lesson videos.
+2. Work through the lesson notebooks/code.
+3. Read the homework instructions on GitHub.
+4. Submit answers through the course platform before the deadline.
+
+Homework is similar to the lesson flow, but uses a different dataset or slightly different task.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""homework different from lesson notebooks code examples\""}""}]",0.00145575,04919992b3
+How do I find my own entry on the leaderboard if I can’t spot my name?,"Click **“Jump to your record on the leaderboard”** to go straight to your entry.
+
+If you want to see what name you’re listed under, open **“Edit Course Profile”** — the first field is your public/display name. By default it may be a random nickname like **“Lucid Elbakyan.”**","When you set up your account, you are automatically assigned a random name, such as “Lucid Elbakyan.” Click on the ""Jump to your record on the leaderboard"" link to find your entry.
+
+If you want to see what your Display name is, click on the ""Edit Course Profile"" button.
+
+<{IMAGE:image_1}>
+
+- **First field:** This is your nickname/displayed name. You can change it if you want to be known by your Slack username, GitHub username, or any other nickname of your choice. This is useful if you want to remain anonymous.
+- **Second field:** Change this to your official name as in your identification documents—passport, national ID card, driver's license, etc. This is mandatory if you do not want ""Lucid Elbakyan"" on your certificate. This name will appear on your Certificate!","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""find my own entry leaderboard can't spot my name locate my ranking search username\""}""}]",0.0017400,c2903069a0
+Why does the leaderboard show some random nickname instead of my real name?,"The leaderboard uses a separate **public display name**, which is assigned as a random nickname by default — not your real/certificate name.
+
+You can change it in **Edit Course Profile**:
+- **First field:** leaderboard nickname/display name
+- **Second field:** official name for your certificate
+
+So if you see a random nickname, that’s expected until you update your display name.","When you set up your account, you are automatically assigned a random name, such as “Lucid Elbakyan.” Click on the ""Jump to your record on the leaderboard"" link to find your entry.
+
+If you want to see what your Display name is, click on the ""Edit Course Profile"" button.
+
+<{IMAGE:image_1}>
+
+- **First field:** This is your nickname/displayed name. You can change it if you want to be known by your Slack username, GitHub username, or any other nickname of your choice. This is useful if you want to remain anonymous.
+- **Second field:** Change this to your official name as in your identification documents—passport, national ID card, driver's license, etc. This is mandatory if you do not want ""Lucid Elbakyan"" on your certificate. This name will appear on your Certificate!","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""leaderboard random nickname real name display nickname profile name\""}""}]",0.0016785,c2903069a0
+Where can I check what display name I’m using in the course profile?,"You can check it in **Edit Course Profile**.
+
+That’s where your **display name / nickname** is shown in the **first field**. If you want, I can also explain which field is used for the leaderboard vs. the certificate name.","When you set up your account, you are automatically assigned a random name, such as “Lucid Elbakyan.” Click on the ""Jump to your record on the leaderboard"" link to find your entry.
+
+If you want to see what your Display name is, click on the ""Edit Course Profile"" button.
+
+<{IMAGE:image_1}>
+
+- **First field:** This is your nickname/displayed name. You can change it if you want to be known by your Slack username, GitHub username, or any other nickname of your choice. This is useful if you want to remain anonymous.
+- **Second field:** Change this to your official name as in your identification documents—passport, national ID card, driver's license, etc. This is mandatory if you do not want ""Lucid Elbakyan"" on your certificate. This name will appear on your Certificate!","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""check what display name I\u2019m using in the course profile\""}""}]",0.00123525,c2903069a0
+Can I change the name that appears publicly in the course leaderboard or just on my certificate?,"Yes — you can change them separately.
+
+- **Public leaderboard name:** this is the **first field** in **Edit Course Profile**. It controls the nickname shown publicly on the leaderboard.
+- **Certificate name:** this is the **second field** in **Edit Course Profile**. It appears only on your certificate and is not shared publicly.
+
+So you can keep your real name on the certificate and use a different public nickname for the leaderboard.","When you set up your account, you are automatically assigned a random name, such as “Lucid Elbakyan.” Click on the ""Jump to your record on the leaderboard"" link to find your entry.
+
+If you want to see what your Display name is, click on the ""Edit Course Profile"" button.
+
+<{IMAGE:image_1}>
+
+- **First field:** This is your nickname/displayed name. You can change it if you want to be known by your Slack username, GitHub username, or any other nickname of your choice. This is useful if you want to remain anonymous.
+- **Second field:** Change this to your official name as in your identification documents—passport, national ID card, driver's license, etc. This is mandatory if you do not want ""Lucid Elbakyan"" on your certificate. This name will appear on your Certificate!","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""change name appears publicly in course leaderboard certificate public name leaderboard certificate name change\""}""}]",0.00130125,c2903069a0
+What should I edit in my course profile if I want a different nickname and the correct name on my certificate?,"In **Edit Course Profile**, change:
+
+- the **first field** for your **public nickname/display name** on the leaderboard
+- the **second field** for the **official name printed on your certificate**
+
+So if you want a different nickname and the correct certificate name, edit **both fields** accordingly.","When you set up your account, you are automatically assigned a random name, such as “Lucid Elbakyan.” Click on the ""Jump to your record on the leaderboard"" link to find your entry.
+
+If you want to see what your Display name is, click on the ""Edit Course Profile"" button.
+
+<{IMAGE:image_1}>
+
+- **First field:** This is your nickname/displayed name. You can change it if you want to be known by your Slack username, GitHub username, or any other nickname of your choice. This is useful if you want to remain anonymous.
+- **Second field:** Change this to your official name as in your identification documents—passport, national ID card, driver's license, etc. This is mandatory if you do not want ""Lucid Elbakyan"" on your certificate. This name will appear on your Certificate!","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""course profile nickname certificate correct name edit profile name on certificate\""}""}]",0.0012420,c2903069a0
+"Can I do the course on my own schedule and still get a certificate later, or does it have to be with a live cohort?","You can work through the material on your own schedule, but **you can only get a certificate if you finish with a live cohort**.
+
+To receive the certificate, you need to:
+- complete the **capstone project**
+- complete the **required peer reviews**
+
+Homework is **not** required. You can prepare in self-paced mode, but **project submission and peer review must happen while a live cohort is accepting them**.","No, you can only get a certificate if you finish the course with a ""live"" cohort.
+
+To get the certificate, you need to finish a capstone project and complete the
+required peer reviews. Homework is not required. You can work through the
+material and prepare your project in self-paced mode, but project submission and
+peer review must happen while a live cohort is accepting them.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""self-paced on my own schedule certificate cohort live cohort course certificate later\""}""}]",0.00120975,69d122f12e
+"If I study the material self-paced, what do I still need to do to qualify for the certificate?","If you study self-paced, that’s fine for preparing, but **you still need to finish the course with a live cohort to get a certificate**.
+
+For the certificate, you must:
+- **submit and pass the capstone project**
+- **complete the required peer reviews**
+
+A key point: **homework is not required** for the certificate.
+
+Also, the **project submission and peer review must happen while a live cohort is accepting them** — you can’t complete those certificate steps entirely self-paced.","No, you can only get a certificate if you finish the course with a ""live"" cohort.
+
+To get the certificate, you need to finish a capstone project and complete the
+required peer reviews. Homework is not required. You can work through the
+material and prepare your project in self-paced mode, but project submission and
+peer review must happen while a live cohort is accepting them.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""self-paced certificate qualify requirements certificate course completion exam assignments\""}""}]",0.00140775,69d122f12e
+"Is homework required for the certificate, or is the capstone project the main requirement?","Homework is **not required** for the certificate.
+
+The main requirements are:
+- **Finish the capstone project**
+- **Complete the required peer reviews**
+- Meet the **minimum capstone pass score** for your cohort
+
+So yes, the **capstone project is the key requirement**, not homework.","No, you can only get a certificate if you finish the course with a ""live"" cohort.
+
+To get the certificate, you need to finish a capstone project and complete the
+required peer reviews. Homework is not required. You can work through the
+material and prepare your project in self-paced mode, but project submission and
+peer review must happen while a live cohort is accepting them.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""homework required certificate capstone project main requirement\""}""}]",0.001095,69d122f12e
+Can I prepare my capstone in self-paced mode and submit it whenever I’m ready?,"You can **prepare** your capstone in self-paced mode, but you **cannot submit it whenever you’re ready**.
+
+Submission and peer review must happen **while a live cohort is accepting them**. So if there’s no active cohort, you can work on the project, but you’ll need to wait for the next live cohort to submit it.","No, you can only get a certificate if you finish the course with a ""live"" cohort.
+
+To get the certificate, you need to finish a capstone project and complete the
+required peer reviews. Homework is not required. You can work through the
+material and prepare your project in self-paced mode, but project submission and
+peer review must happen while a live cohort is accepting them.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""capstone self-paced mode submit whenever ready\""}""}]",0.00111375,69d122f12e
+Do the project submission and peer reviews have to happen during an active cohort to get the certificate?,"Yes. To get the certificate, your capstone project submission and the required peer reviews must happen while a live cohort is accepting them.
+
+You can work on the course and prepare the project in self-paced mode, but the actual submission and peer review need to occur during an active cohort’s submission/review window.","No, you can only get a certificate if you finish the course with a ""live"" cohort.
+
+To get the certificate, you need to finish a capstone project and complete the
+required peer reviews. Homework is not required. You can work through the
+material and prepare your project in self-paced mode, but project submission and
+peer review must happen while a live cohort is accepting them.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""project submission peer reviews active cohort certificate submission reviews active cohort\""}""}]",0.00109425,69d122f12e
+"If I skipped the first homework, am I still eligible for the course certificate?","Yes — skipping the first homework does **not** disqualify you from the certificate.
+
+According to the course FAQ, **homework is not mandatory**. To get the certificate, you need to **pass the Capstone project** and complete the required peer reviews. Homework points only affect your leaderboard rank.","Yes, you need to pass the Capstone project to get the certificate. Homework is not mandatory, though it is recommended for reinforcing concepts, and the points awarded count towards your rank on the leaderboard.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""certificate eligibility missed first homework homework requirement course certificate\""}""}]",0.00107175,9f689c185f
+"Do I have to complete every homework assignment to get certified, or is the capstone enough?","No — you do **not** have to complete every homework assignment to get certified.
+
+For this course, **homework is not mandatory**. The FAQ says that **passing the Capstone project is enough for certification**. Homework points only affect your **leaderboard rank**, not your certificate.
+
+","Yes, you need to pass the Capstone project to get the certificate. Homework is not mandatory, though it is recommended for reinforcing concepts, and the points awarded count towards your rank on the leaderboard.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""certified homework assignments capstone enough required complete every homework assignment certification\""}""}]",0.00127425,9f689c185f
+"Is homework required for the certificate in this course, or just recommended?","Homework is **not required** for the certificate.
+
+To get the certificate, you need to:
+- finish the course with a **live cohort**
+- complete the **capstone project**
+- complete the **required peer reviews**
+
+Homework is **optional**, though it’s **recommended** because it helps reinforce the material and can affect your leaderboard rank.","Yes, you need to pass the Capstone project to get the certificate. Homework is not mandatory, though it is recommended for reinforcing concepts, and the points awarded count towards your rank on the leaderboard.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""homework required certificate recommended course homework certificate\""}""}]",0.0010950,9f689c185f
+Can I still receive the certificate if I missed some homework but finish the Capstone project?,"Yes — homework is **not mandatory** for the certificate.
+
+According to the FAQ, you can still receive the certificate if you **pass the Capstone project**. Just make sure you also complete the **required peer reviews**.","Yes, you need to pass the Capstone project to get the certificate. Homework is not mandatory, though it is recommended for reinforcing concepts, and the points awarded count towards your rank on the leaderboard.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""certificate missed homework finish capstone project\""}""}]",0.0010185,9f689c185f
+"Does not doing the homework affect my chance of getting the certificate, or only my leaderboard score?","Not doing the homework does **not** affect your chance of getting the certificate. Homework is **not mandatory**.
+
+What it **does** affect is your **leaderboard score/rank** — homework points count toward the leaderboard.
+
+To get the certificate, the key requirement is to **pass the Capstone project** (and, for the certificate path, complete any required peer reviews if applicable).","Yes, you need to pass the Capstone project to get the certificate. Homework is not mandatory, though it is recommended for reinforcing concepts, and the points awarded count towards your rank on the leaderboard.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""homework affect certificate leaderboard score certificate completion homework optional\""}""}]",0.00124875,9f689c185f
+Why does the homework content keep changing before the deadline?,"The homework can still change until it is officially ready.
+
+It’s considered ready only when **both** of these are true:
+
+- The homework form is open on the course platform.
+- The homework title no longer contains **`[DRAFT]`**.
+
+So if you’re working on it before that, changes are still possible. In short: **working ahead is allowed, but it’s at your own risk because the final version may differ.**","If the homework title contains `[DRAFT]`, it means the homework is not ready yet.
+
+The homework is ready only when both are true:
+
+- The homework form is open on the course management platform.
+- The homework title does not contain `[DRAFT]`.
+
+Until then, the content can still change. Working on the material or homework in advance is at your own risk, because the final version can be different.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""homework content keep changing before the deadline\""}""}]",0.0013800,96286b4be4
+How do I know if a homework is actually ready and not still being edited?,"A homework is considered ready only when **both** of these are true:
+
+- The homework form is open on the course management platform.
+- The homework title **does not** contain `[DRAFT]`.
+
+If the title still has `[DRAFT]`, it means it’s **not ready yet** and the content may still change. Working on it before that is at your own risk because the final version can be different.","If the homework title contains `[DRAFT]`, it means the homework is not ready yet.
+
+The homework is ready only when both are true:
+
+- The homework form is open on the course management platform.
+- The homework title does not contain `[DRAFT]`.
+
+Until then, the content can still change. Working on the material or homework in advance is at your own risk, because the final version can be different.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""homework ready not still being edited published draft editing status how do I know\""}""}]",0.0014895,96286b4be4
+What does it mean when a homework title has [DRAFT] in it?,"If a homework title contains `[DRAFT]`, it means the homework is **not ready yet**.
+
+The homework is considered ready only when:
+
+- the homework form is open on the course management platform, and
+- the title no longer contains `[DRAFT]`.
+
+Until then, the content may still change, so working on it early is at your own risk.","If the homework title contains `[DRAFT]`, it means the homework is not ready yet.
+
+The homework is ready only when both are true:
+
+- The homework form is open on the course management platform.
+- The homework title does not contain `[DRAFT]`.
+
+Until then, the content can still change. Working on the material or homework in advance is at your own risk, because the final version can be different.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""homework title [DRAFT] meaning\""}""}]",0.001311,96286b4be4
+"Can I start working on a homework before the form opens, or is that risky?","Yes — it’s **risky** to work on it in advance.
+
+The FAQ says the homework is considered **ready only when both are true**:
+
+- the homework form is open on the course platform, and
+- the homework title **does not** contain `[DRAFT]`
+
+Until then, the content can still change, so anything you do before that is **at your own risk** because the final version may be different.","If the homework title contains `[DRAFT]`, it means the homework is not ready yet.
+
+The homework is ready only when both are true:
+
+- The homework form is open on the course management platform.
+- The homework title does not contain `[DRAFT]`.
+
+Until then, the content can still change. Working on the material or homework in advance is at your own risk, because the final version can be different.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""homework form opens before starts working risky early homework form opens\""}""}]",0.00129975,96286b4be4
+When should I treat the homework as final so it won't change anymore?,"Treat the homework as final only when **both** are true:
+
+- the homework form is **open** on the course platform, and
+- the homework title **does not contain `[DRAFT]`**.
+
+Until then, the homework can still change, so working on it early is at your own risk.","If the homework title contains `[DRAFT]`, it means the homework is not ready yet.
+
+The homework is ready only when both are true:
+
+- The homework form is open on the course management platform.
+- The homework title does not contain `[DRAFT]`.
+
+Until then, the content can still change. Working on the material or homework in advance is at your own risk, because the final version can be different.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""When should I treat the homework as final so it won't change anymore?\""}""}]",0.00132075,96286b4be4
+When is the next LLM Zoomcamp cohort expected to start?,"LLM Zoomcamp runs once a year, and the next live cohort is expected around **May–June 2027**.
+
+Until then, you can still go through the materials in **self-paced mode**.","LLM Zoomcamp runs once a year. The next live cohort is expected around
+May-June 2027.
+
+Until then, you can go through the materials in self-paced mode.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""next LLM Zoomcamp cohort expected to start\""}""}]",0.001047,bd31146b0e
+"How often does LLM Zoomcamp run, and when is the next live session?","LLM Zoomcamp runs **once a year**. The **next live cohort is expected around May–June 2027**.
+
+Until then, you can follow the course materials in **self-paced mode**.","LLM Zoomcamp runs once a year. The next live cohort is expected around
+May-June 2027.
+
+Until then, you can go through the materials in self-paced mode.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""LLM Zoomcamp how often run next live session\""}""}]",0.00106425,bd31146b0e
+"Is there a new cohort of the course coming soon, or is it only once a year?","LLM Zoomcamp runs once a year. The next live cohort is expected around May–June 2027.
+
+Until then, you can go through the materials in self-paced mode.","LLM Zoomcamp runs once a year. The next live cohort is expected around
+May-June 2027.
+
+Until then, you can go through the materials in self-paced mode.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""new cohort coming soon once a year cohort schedule course\""}""}]",0.0010095,bd31146b0e
+"Can I take LLM Zoomcamp before the next live cohort, or is there a self-paced option?","Yes — you can take LLM Zoomcamp in self-paced mode before the next live cohort.
+
+From the FAQ:
+- The course runs once a year.
+- The next live cohort is expected around May–June 2027.
+- Until then, you can go through the materials self-paced.
+
+One important note:
+- You can study self-paced, but to get a certificate you must finish with a live cohort, including the capstone project and required peer reviews.
+
+If you want, I can also summarize what you can and can’t do in self-paced mode.","LLM Zoomcamp runs once a year. The next live cohort is expected around
+May-June 2027.
+
+Until then, you can go through the materials in self-paced mode.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""LLM Zoomcamp self-paced before next live cohort\""}""}]",0.00176475,bd31146b0e
+What should I do if I want to start the course now instead of waiting for the next cohort?,"You don’t need to wait for the next cohort — you can start **anytime in self-paced mode**.
+
+A good starting point is:
+1. the **LLM Zoomcamp docs**
+2. the **general Zoomcamp logistics docs**
+3. the **LLM Zoomcamp GitHub repository**
+
+The videos and GitHub materials are already available. If you follow the course now, just use the **course management platform** for the deadlines when you’re ready to submit homework.","LLM Zoomcamp runs once a year. The next live cohort is expected around
+May-June 2027.
+
+Until then, you can go through the materials in self-paced mode.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""start the course now instead of waiting for the next cohort\""}""}]",0.0012675,bd31146b0e
+Where can I find the course videos if I’m just starting out?,"If you’re just starting out, the best place to begin is the **LLM Zoomcamp GitHub repository**. Each lesson folder has the relevant **videos linked at the top** of the lesson page.
+
+Start here:
+- **LLM Zoomcamp GitHub repo:** https://github.com/DataTalksClub/llm-zoomcamp
+
+If you’re unsure where to go next, use the GitHub repo first — it’s usually more up to date than the YouTube playlist.","Use the [LLM Zoomcamp GitHub repository](https://github.com/DataTalksClub/llm-zoomcamp) as the main entry point.
+
+Open the lesson folders in the repo. Each lesson page has the relevant videos linked at the top.
+
+<{IMAGE:lessons}>
+
+When in doubt, follow the GitHub repo first, because it is easier to keep updated than the YouTube playlist.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""course videos getting started where to find course videos new student\""}""}]",0.0014535,31456f4b5f
+Is there a main place I should open first to get to the lectures?,"Yes — the **LLM Zoomcamp GitHub repository** is the main entry point.
+
+Open the **lesson folders** in the repo, and each lesson page has the relevant **lecture videos linked at the top**. If anything is unclear, start with the GitHub repo first since it’s usually more up to date than the YouTube playlist.","Use the [LLM Zoomcamp GitHub repository](https://github.com/DataTalksClub/llm-zoomcamp) as the main entry point.
+
+Open the lesson folders in the repo. Each lesson page has the relevant videos linked at the top.
+
+<{IMAGE:lessons}>
+
+When in doubt, follow the GitHub repo first, because it is easier to keep updated than the YouTube playlist.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""main place open first lectures where to find lectures course site main page lectures\""}""}]",0.0011445,31456f4b5f
+"Do the lesson pages include links to the videos, or do I need to search somewhere else?","Yes — the lesson pages include the relevant video links at the top.
+
+The FAQ says to use the **LLM Zoomcamp GitHub repository** as the main entry point, and to open the lesson folders there. It also notes that if you’re unsure, it’s better to follow the **GitHub repo** first because it’s easier to keep updated than the YouTube playlist.
+
+So you shouldn’t need to search somewhere else.","Use the [LLM Zoomcamp GitHub repository](https://github.com/DataTalksClub/llm-zoomcamp) as the main entry point.
+
+Open the lesson folders in the repo. Each lesson page has the relevant videos linked at the top.
+
+<{IMAGE:lessons}>
+
+When in doubt, follow the GitHub repo first, because it is easier to keep updated than the YouTube playlist.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""lesson pages include links to videos or need to search somewhere else videos lesson pages\""}""}]",0.00131925,31456f4b5f
+Should I use the YouTube playlist or the course GitHub repo to find the latest lecture links?,Use the **course GitHub repo** first. The FAQ says it’s the **main entry point** and is **easier to keep updated than the YouTube playlist**. Each lesson page in the repo has the relevant videos linked at the top.,"Use the [LLM Zoomcamp GitHub repository](https://github.com/DataTalksClub/llm-zoomcamp) as the main entry point.
+
+Open the lesson folders in the repo. Each lesson page has the relevant videos linked at the top.
+
+<{IMAGE:lessons}>
+
+When in doubt, follow the GitHub repo first, because it is easier to keep updated than the YouTube playlist.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""YouTube playlist course GitHub repo latest lecture links\""}""}]",0.0012045,31456f4b5f
+I can’t see the videos for a lesson — where are they listed?,"The lesson videos are listed in the course GitHub repository. Open the lesson folders there, and each lesson page has the relevant videos linked at the top.
+
+Main entry point:
+- https://github.com/DataTalksClub/llm-zoomcamp
+
+If you’re not sure where to start, use the GitHub repo first, since it’s kept more up to date than the YouTube playlist.","Use the [LLM Zoomcamp GitHub repository](https://github.com/DataTalksClub/llm-zoomcamp) as the main entry point.
+
+Open the lesson folders in the repo. Each lesson page has the relevant videos linked at the top.
+
+<{IMAGE:lessons}>
+
+When in doubt, follow the GitHub repo first, because it is easier to keep updated than the YouTube playlist.","[{""name"": ""search"", ""arguments"": ""{\""query\"":\""videos lesson where listed can't see videos lesson\""}""}]",0.00140175,31456f4b5f
