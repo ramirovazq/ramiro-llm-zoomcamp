@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Proyecto anidado independiente"
 dependencies = [
     "dotenv>=0.9.9",
+    "gitsource>=0.0.5",
     "jupyter>=1.1.1",
     "minsearch>=0.2.0",
     "openai>=3.22.1",
