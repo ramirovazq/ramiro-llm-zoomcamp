@@ -1,0 +1,361 @@
+question,document
+"What is a retrieval-augmented generation system, and why does it help with an LLM’s cutoff, missing data, and hallucinations?",01-agentic-rag/lessons/01-intro.md
+Why does the lesson build the RAG example in plain Python instead of using a framework right away?,01-agentic-rag/lessons/01-intro.md
+How does a phone’s autocomplete example relate to how large language models generate text?,01-agentic-rag/lessons/01-intro.md
+"What kind of FAQ assistant is this module going to build for the course, and what sort of question should it answer?",01-agentic-rag/lessons/01-intro.md
+"What are the main things covered in the first part of the module, and how is the second part different?",01-agentic-rag/lessons/01-intro.md
+What do I need installed before I can follow this lesson and run the notebooks?,01-agentic-rag/lessons/02-environment.md
+How do I set up a new project from scratch with uv for this course?,01-agentic-rag/lessons/02-environment.md
+"Which packages are required, and what is each one used for in the project?",01-agentic-rag/lessons/02-environment.md
+How should I store my OpenAI or other provider API key so I don't expose it by accident?,01-agentic-rag/lessons/02-environment.md
+"How can I configure the OpenAI client if I want to use Groq instead of OpenAI, and is there a way to load .env automatically?",01-agentic-rag/lessons/02-environment.md
+Why doesn’t a normal LLM answer course questions correctly if I ask it directly?,01-agentic-rag/lessons/03-rag.md
+How does adding FAQ text to the prompt make the answer more accurate?,01-agentic-rag/lessons/03-rag.md
+"What does RAG mean, and what are the two parts behind it?",01-agentic-rag/lessons/03-rag.md
+What is the role of the search step in a RAG system?,01-agentic-rag/lessons/03-rag.md
+"If the retrieved document is wrong, what happens to the final answer, and can the search or LLM be swapped out?",01-agentic-rag/lessons/03-rag.md
+"Where does the FAQ data come from, and how do you fetch it in code?",01-agentic-rag/lessons/04-dataset.md
+What fields does each FAQ record include in this dataset?,01-agentic-rag/lessons/04-dataset.md
+Why does the course use course slugs when searching the FAQ entries?,01-agentic-rag/lessons/04-dataset.md
+How is this FAQ dataset used inside the RAG workflow?,01-agentic-rag/lessons/04-dataset.md
+"Is the FAQ data already cleaned and ready to use, or do you still need to prepare it first?",01-agentic-rag/lessons/04-dataset.md
+How does a basic search engine decide which documents to show first?,01-agentic-rag/lessons/05-search.md
+Why would keyword search miss two questions that mean the same thing?,01-agentic-rag/lessons/05-search.md
+"What kinds of fields does minsearch treat as searchable text, and which one is used for exact course matching?",01-agentic-rag/lessons/05-search.md
+Why does the lesson give the question field more weight than the section field when ranking results?,01-agentic-rag/lessons/05-search.md
+"How can you limit search results so they only come from one course, like the LLM Zoomcamp?",01-agentic-rag/lessons/05-search.md
+Why do we need to include the search results in the prompt when asking the LLM a question?,01-agentic-rag/lessons/06-building-prompt.md
+What is the difference between the fixed instructions and the changing user message in this setup?,01-agentic-rag/lessons/06-building-prompt.md
+How does the prompt tell the model to answer if the needed information is not in the provided context?,01-agentic-rag/lessons/06-building-prompt.md
+What does the context-building step do to each search result before sending it to the model?,01-agentic-rag/lessons/06-building-prompt.md
+How are the user’s question and the retrieved context combined into the final prompt?,01-agentic-rag/lessons/06-building-prompt.md
+How do you send the constructed prompt to the model in this RAG setup?,01-agentic-rag/lessons/07-llm.md
+What is the easiest way to get just the generated text from the OpenAI response object?,01-agentic-rag/lessons/07-llm.md
+Why does the lesson use a message list with separate instruction and user entries instead of a single prompt string?,01-agentic-rag/lessons/07-llm.md
+How do you estimate the cost of one request from the token counts returned by the API?,01-agentic-rag/lessons/07-llm.md
+"How are search, prompt building, and the language model combined into the full RAG function?",01-agentic-rag/lessons/07-llm.md
+Why does the lesson suggest moving the RAG code into separate helper files instead of keeping it in notebooks?,01-agentic-rag/lessons/08-rag-helper.md
+"What does the ingestion file do, and what two functions are supposed to be put in it?",01-agentic-rag/lessons/08-rag-helper.md
+"Why is the RAG logic wrapped in a class, and what problem does that solve with the index and LLM client?",01-agentic-rag/lessons/08-rag-helper.md
+How does the helper class decide which search index or course to use when answering a question?,01-agentic-rag/lessons/08-rag-helper.md
+What are the main steps the `rag` method runs before returning an answer?,01-agentic-rag/lessons/08-rag-helper.md
+Why would a RAG system stop building the search index every time it starts up?,01-agentic-rag/lessons/09-data-ingestion.md
+What is the point of separating the data-loading step from the search step in a RAG pipeline?,01-agentic-rag/lessons/09-data-ingestion.md
+How does sqlitesearch differ from minsearch when it comes to storing the index and surviving restarts?,01-agentic-rag/lessons/09-data-ingestion.md
+How do you set up the ingestion notebook to load FAQ data and save it into a SQLite-backed index?,01-agentic-rag/lessons/09-data-ingestion.md
+Can one notebook keep adding documents while another notebook is already querying the same database file?,01-agentic-rag/lessons/09-data-ingestion.md
+What are the main pieces that make up the RAG pipeline built in this module?,01-agentic-rag/lessons/10-rag-next-steps.md
+Why would using an agent help when the first search results are bad or when the user asks in another language?,01-agentic-rag/lessons/10-rag-next-steps.md
+How is vector search different from the keyword search used earlier in the course?,01-agentic-rag/lessons/10-rag-next-steps.md
+"What can Elasticsearch do for a search system, and why might someone choose it over the simpler setup?",01-agentic-rag/lessons/10-rag-next-steps.md
+"Why does the lesson recommend RAG before trying fine-tuning, and what are the drawbacks of fine-tuning?",01-agentic-rag/lessons/10-rag-next-steps.md
+Why can a plain RAG setup fail when the user misspells something or asks in a weird way?,01-agentic-rag/lessons/11-agents-intro.md
+What does it mean to let the model be in control instead of following a fixed search-and-answer flow?,01-agentic-rag/lessons/11-agents-intro.md
+How can an LLM help when the first search result is useless?,01-agentic-rag/lessons/11-agents-intro.md
+"What is an agent in this context, and how is it different from a normal pipeline?",01-agentic-rag/lessons/11-agents-intro.md
+What topics will be covered next in this part of the module?,01-agentic-rag/lessons/11-agents-intro.md
+What does the RAG setup do with the FAQ document before the model answers a question?,01-agentic-rag/lessons/12-rag-revision.md
+"Which helper files are used for the RAG pipeline, and what is each one responsible for?",01-agentic-rag/lessons/12-rag-revision.md
+How do you initialize the OpenAI client and build the FAQ search index in this lesson?,01-agentic-rag/lessons/12-rag-revision.md
+"Why does the system fail when someone types ""Olama"" instead of ""Ollama""?",01-agentic-rag/lessons/12-rag-revision.md
+What is the main weakness of this fixed RAG flow that makes the lesson say an agent is needed?,01-agentic-rag/lessons/12-rag-revision.md
+How is an agent-style RAG setup different from the usual fixed search-and-answer flow?,01-agentic-rag/lessons/13-function-calling.md
+"Why did the typo example with “Olama” fail in plain RAG, and how does tool use fix it?",01-agentic-rag/lessons/13-function-calling.md
+What does the model need from us so it can decide when to run a search function?,01-agentic-rag/lessons/13-function-calling.md
+"What happens after the model returns a function call, and why do we send that result back to it?",01-agentic-rag/lessons/13-function-calling.md
+"Why do we have to make two API calls in function calling, and how does that affect cost?",01-agentic-rag/lessons/13-function-calling.md
+Why does a single function call approach break down when the model needs to search more than once?,01-agentic-rag/lessons/14-agentic-loop.md
+"What are the three main parts of an agent in this lesson, and what does each part do?",01-agentic-rag/lessons/14-agentic-loop.md
+How does the loop know when to keep calling tools and when to stop?,01-agentic-rag/lessons/14-agentic-loop.md
+"Why does the lesson add a developer message, and what kinds of behavior does it try to encourage?",01-agentic-rag/lessons/14-agentic-loop.md
+How can this agent be made to avoid answering questions that are outside the course topic?,01-agentic-rag/lessons/14-agentic-loop.md
+Why use ToyAIKit for an agent loop instead of writing the loop yourself every time?,01-agentic-rag/lessons/15-frameworks.md
+How can ToyAIKit build a tool schema automatically from a Python function?,01-agentic-rag/lessons/15-frameworks.md
+What do you need to create before running an agent with ToyAIKit in a notebook?,01-agentic-rag/lessons/15-frameworks.md
+"What does the runner return after one prompt, and what kind of info can you inspect from it?",01-agentic-rag/lessons/15-frameworks.md
+"How do you continue the same conversation with ToyAIKit after one loop call, or switch to an interactive chat mode?",01-agentic-rag/lessons/15-frameworks.md
+What parts of the agent loop stay the same if I move from one framework to another?,01-agentic-rag/lessons/16-other-frameworks.md
+Which OpenAI SDK is recommended here if I want to build agents using OpenAI tools and conversations?,01-agentic-rag/lessons/16-other-frameworks.md
+What makes PydanticAI a good option compared with other agent frameworks?,01-agentic-rag/lessons/16-other-frameworks.md
+When would LangChain or LangGraph be a better fit than the other frameworks mentioned?,01-agentic-rag/lessons/16-other-frameworks.md
+Why does the lesson say I should avoid using an agent unless I really need one?,01-agentic-rag/lessons/16-other-frameworks.md
+Why does keyword search fail on questions that mean the same thing but use different wording?,02-vector-search/lessons/01-intro.md
+What is vector search actually matching instead of exact words?,02-vector-search/lessons/01-intro.md
+How does the vector search workflow work from indexing to answering a query?,02-vector-search/lessons/01-intro.md
+What role do embeddings and cosine similarity play in vector search?,02-vector-search/lessons/01-intro.md
+"When should I use vector search instead of keyword search, and why might hybrid search be useful?",02-vector-search/lessons/01-intro.md
+"What does it mean to embed text, and why do we need embeddings for vector search?",02-vector-search/lessons/02-embeddings.md
+"How are word-level embeddings different from sentence-level ones, and why does context matter?",02-vector-search/lessons/02-embeddings.md
+"Why does the lesson recommend sentence-transformers, and what model do they use for the FAQ examples?",02-vector-search/lessons/02-embeddings.md
+How do you tell whether two texts are similar using embeddings in this lesson?,02-vector-search/lessons/02-embeddings.md
+"What is cosine similarity, and why does the dot product work for the chosen model?",02-vector-search/lessons/02-embeddings.md
+How do you turn each FAQ item into input for the embedding model?,02-vector-search/lessons/03-embeddings-dataset.md
+Why does the lesson combine the question and answer before embedding a document?,02-vector-search/lessons/03-embeddings-dataset.md
+How are the embeddings computed for the full dataset without sending everything at once?,02-vector-search/lessons/03-embeddings-dataset.md
+What batch size is used when creating vectors from the FAQ texts?,02-vector-search/lessons/03-embeddings-dataset.md
+What shape does the final NumPy matrix have after all embeddings are generated?,02-vector-search/lessons/03-embeddings-dataset.md
+How does the search step compare a user query to every stored document embedding?,02-vector-search/lessons/04-vector-search.md
+Why is using a matrix dot product faster than looping through documents one by one?,02-vector-search/lessons/04-vector-search.md
+How do you find the single best matching document from the similarity scores?,02-vector-search/lessons/04-vector-search.md
+How can you get the top five matching documents instead of only the best one?,02-vector-search/lessons/04-vector-search.md
+Why would you send several retrieved documents to the LLM instead of just the highest-scoring result?,02-vector-search/lessons/04-vector-search.md
+How do you use minsearch for vector lookup instead of writing the numpy search code yourself?,02-vector-search/lessons/05-minsearch-vector.md
+What do you need to pass when building a VectorSearch index with your embeddings and documents?,02-vector-search/lessons/05-minsearch-vector.md
+"How does searching work with VectorSearch, and what does it return for a query vector?",02-vector-search/lessons/05-minsearch-vector.md
+"Can minsearch limit vector results to just one course, and if so how do you do that?",02-vector-search/lessons/05-minsearch-vector.md
+Why would filtering by course matter before ranking the answers in vector search?,02-vector-search/lessons/05-minsearch-vector.md
+How do you switch a RAG setup from keyword lookup to vector-based lookup without rewriting the whole pipeline?,02-vector-search/lessons/06-rag-vector.md
+Why does the vector-search version need to turn the user question into an embedding before searching?,02-vector-search/lessons/06-rag-vector.md
+What extra argument does the vector-search RAG subclass need compared with the base helper class?,02-vector-search/lessons/06-rag-vector.md
+"In the example, what parts of the RAG flow stay the same when replacing text search with vector search?",02-vector-search/lessons/06-rag-vector.md
+Why is vector search better than keyword search for questions that are phrased differently?,02-vector-search/lessons/06-rag-vector.md
+"What are the main drawbacks of using minsearch for vector retrieval, and why do they matter more as the dataset gets bigger?",02-vector-search/lessons/07-sqlitesearch-vector.md
+How is approximate nearest neighbor search different from exact nearest neighbor search in this lesson?,02-vector-search/lessons/07-sqlitesearch-vector.md
+What does sqlitesearch do that lets you save vector indexes and use them again later without rebuilding everything?,02-vector-search/lessons/07-sqlitesearch-vector.md
+"Which ANN modes does sqlitesearch support, and when would each one be a good fit?",02-vector-search/lessons/07-sqlitesearch-vector.md
+"How do you use the sqlitesearch index inside the RAG setup, including query encoding and filtering by course?",02-vector-search/lessons/07-sqlitesearch-vector.md
+How do you set up Postgres with pgvector so the extension is available and data survives restarts?,02-vector-search/lessons/08-pgvector.md
+"What Python package do you need to connect to Postgres here, and how is it different from psycopg2?",02-vector-search/lessons/08-pgvector.md
+How are the FAQ rows and their 384-dimensional embeddings stored in the database table?,02-vector-search/lessons/08-pgvector.md
+"How does the search query find the closest matches, and what does the cosine operator return?",02-vector-search/lessons/08-pgvector.md
+When would you use an HNSW index with pgvector instead of plain row-by-row search?,02-vector-search/lessons/08-pgvector.md
+Why would I use ONNX Runtime for embeddings instead of sentence-transformers in production?,02-vector-search/lessons/09-onnx-embedder.md
+"How much smaller was the environment when using ONNX Runtime, and what did that compare to?",02-vector-search/lessons/09-onnx-embedder.md
+"What packages do I actually need at runtime for the ONNX setup, and which ones are only for downloading the model?",02-vector-search/lessons/09-onnx-embedder.md
+What does the embedder do internally before it returns an embedding vector?,02-vector-search/lessons/09-onnx-embedder.md
+"Which ONNX models can I swap in with the same code, and how do I point the Embedder to a different one?",02-vector-search/lessons/09-onnx-embedder.md
+What are the main things this module taught about embeddings and vector search?,02-vector-search/lessons/10-next-steps.md
+Why wouldn’t you start with vector search in a RAG app if text search already works well enough?,02-vector-search/lessons/10-next-steps.md
+When does it make sense to add vector search after starting with plain text search?,02-vector-search/lessons/10-next-steps.md
+How do hybrid search and reranking help once you already have both text and vector retrieval?,02-vector-search/lessons/10-next-steps.md
+What should I try next if I want to keep improving my search setup after this lesson?,02-vector-search/lessons/10-next-steps.md
+What are the main ways this module says AI can help with workflow automation in Kestra?,03-orchestration/lessons/01-intro.md
+Why does the lesson say context matters so much when using AI in workflows?,03-orchestration/lessons/01-intro.md
+How is using AI inside Kestra different from just asking a chatbot like ChatGPT or Gemini in a browser?,03-orchestration/lessons/01-intro.md
+What do I need set up before I can follow the examples in this module?,03-orchestration/lessons/01-intro.md
+"Does this module only work with Gemini, or can I use other AI providers too?",03-orchestration/lessons/01-intro.md
+Why does ChatGPT often write incorrect workflow code when you ask it to build something without any background info?,03-orchestration/lessons/02-context-engineering.md
+What kinds of mistakes can show up in AI-generated Kestra flows if the model doesn’t have the latest details?,03-orchestration/lessons/02-context-engineering.md
+Why is it important to give an AI model current software and infrastructure context before using its output in production?,03-orchestration/lessons/02-context-engineering.md
+How can a private browser window help when testing a prompt like the NYC taxi to BigQuery flow example?,03-orchestration/lessons/02-context-engineering.md
+What does the lesson say is the main difference between generic AI answers and answers generated with the right context?,03-orchestration/lessons/02-context-engineering.md
+What do I need installed before I can run Kestra locally for this module?,03-orchestration/lessons/03-setup.md
+How do I start and stop the Kestra container with the provided Docker Compose setup?,03-orchestration/lessons/03-setup.md
+"Which API keys do I need for the example flows, and which ones are only needed for certain flows?",03-orchestration/lessons/03-setup.md
+How should I add my API keys so Kestra can use them as secrets?,03-orchestration/lessons/03-setup.md
+What’s the easiest way to load the sample flows into Kestra and run the first agent flow?,03-orchestration/lessons/03-setup.md
+What does Kestra’s AI Copilot do differently from building a flow step by step by hand?,03-orchestration/lessons/04-ai-copilot.md
+Why is Copilot more trustworthy than a general chatbot when it writes Kestra flows?,03-orchestration/lessons/04-ai-copilot.md
+What do I need to set up before I can use Copilot in Kestra’s free version?,03-orchestration/lessons/04-ai-copilot.md
+How can I use Copilot to improve an existing flow instead of creating a brand new one?,03-orchestration/lessons/04-ai-copilot.md
+When should I still edit the generated flow myself after Copilot creates it?,03-orchestration/lessons/04-ai-copilot.md
+How does retrieval-augmented generation help avoid made-up answers when asking about my own documents?,03-orchestration/lessons/05-rag.md
+"What are the two main parts of a RAG workflow, and when would you usually run each one?",03-orchestration/lessons/05-rag.md
+Why does the lesson say the built-in key-value store is okay for demos but not for bigger production setups?,03-orchestration/lessons/05-rag.md
+What changes when you use web search as the source instead of preloaded documents in a RAG flow?,03-orchestration/lessons/05-rag.md
+When should I pick a static retrieval setup over a live web-based one for answering questions?,03-orchestration/lessons/05-rag.md
+"What does Kestra’s AI agent plugin do for the usual agent loop, and what do you still have to configure yourself?",03-orchestration/lessons/06-agents.md
+When should I choose an AI agent instead of a normal workflow in Kestra?,03-orchestration/lessons/06-agents.md
+"What are the main parts of an AI agent setup in Kestra, like the prompt, system instructions, provider, tools, and memory?",03-orchestration/lessons/06-agents.md
+"What kinds of tools can Kestra agents use, and what is each one good for?",03-orchestration/lessons/06-agents.md
+"How can I monitor or debug an agent run in Kestra, such as seeing token use, tool calls, and logs?",03-orchestration/lessons/06-agents.md
+What are the main advantages of using several agents for a harder task instead of one big agent?,03-orchestration/lessons/07-multi-agent.md
+"In the company research example, what does each of the two agents do, and what tools does each one use?",03-orchestration/lessons/07-multi-agent.md
+How does the main agent actually make use of the research agent during the workflow?,03-orchestration/lessons/07-multi-agent.md
+Why is it useful to treat another agent like a tool rather than just running both agents separately?,03-orchestration/lessons/07-multi-agent.md
+What are some good practices to follow when building a multi-agent system?,03-orchestration/lessons/07-multi-agent.md
+"When should I choose an AI copilot, RAG, a normal workflow, an agent, or a multi-agent setup?",03-orchestration/lessons/08-best-practices.md
+"What model should I use for most tasks, and when does it make sense to move up to a stronger one?",03-orchestration/lessons/08-best-practices.md
+What are some good ways to keep LLM API costs down in production or while learning?,03-orchestration/lessons/08-best-practices.md
+How should I handle API keys and secrets so I don't expose them in Git?,03-orchestration/lessons/08-best-practices.md
+"What should I turn on or watch when I'm debugging an AI workflow, and what checks should I do before going live?",03-orchestration/lessons/08-best-practices.md
+Why is it important to think about context when using AI assistants in workflows?,03-orchestration/lessons/09-next-steps.md
+How can I use Kestra’s AI Copilot to create or improve a flow from a plain-language description?,03-orchestration/lessons/09-next-steps.md
+When does it make sense to add retrieval over your own data instead of using a generic model answer?,03-orchestration/lessons/09-next-steps.md
+What kinds of workflow steps are good candidates for an autonomous agent that can choose actions on its own?,03-orchestration/lessons/09-next-steps.md
+"What should I try next after this module if I want to keep building with Kestra AI, and where can I find examples or help?",03-orchestration/lessons/09-next-steps.md
+Why is evaluation such a big deal when comparing search or RAG systems?,04-evaluation/lessons/01-intro.md
+How do you create a test set for search evaluation if you only have FAQ answers?,04-evaluation/lessons/01-intro.md
+What is the A to Q to A-prime setup used for in this lesson?,04-evaluation/lessons/01-intro.md
+What's the difference between offline evaluation and online evaluation here?,04-evaluation/lessons/01-intro.md
+"Which metrics or methods does this module use to judge search, RAG, and agents?",04-evaluation/lessons/01-intro.md
+"Why do we need ground truth data when evaluating search systems, and what does it contain?",04-evaluation/lessons/02-ground-truth.md
+"What are the main ways to create labeled query-document pairs, and why use an LLM here instead of people or logs?",04-evaluation/lessons/02-ground-truth.md
+Why does each FAQ entry need a stable ID for this kind of evaluation?,04-evaluation/lessons/02-ground-truth.md
+How do you make an LLM return questions in a fixed format instead of plain text?,04-evaluation/lessons/02-ground-truth.md
+What does the generated record look like after turning the LLM’s questions into evaluation data?,04-evaluation/lessons/02-ground-truth.md
+How do you generate ground-truth question records for every FAQ document instead of doing just one file at a time?,04-evaluation/lessons/03-ground-truth-batch.md
+"Why does the lesson use a retry wrapper around the LLM call, and what kind of failures is it meant to handle?",04-evaluation/lessons/03-ground-truth-batch.md
+What does the parallel version with a thread pool change compared with looping through the documents one by one?,04-evaluation/lessons/03-ground-truth-batch.md
+How do you turn the per-document outputs into a dataframe and save them as a CSV for later use?,04-evaluation/lessons/03-ground-truth-batch.md
+"How can you estimate the total token cost for generating all those questions, and what was the example cost in this lesson?",04-evaluation/lessons/03-ground-truth-batch.md
+How do I evaluate whether my search is returning the right document for each question in the ground truth set?,04-evaluation/lessons/04-search-evaluation.md
+Why does the lesson say to evaluate only the retrieval step and not the LLM part yet?,04-evaluation/lessons/04-search-evaluation.md
+What is the purpose of putting the search call inside a separate function like `text_search`?,04-evaluation/lessons/04-search-evaluation.md
+How do you turn search results into a relevance list with 0s and 1s?,04-evaluation/lessons/04-search-evaluation.md
+How can the same evaluation code be reused later for vector or hybrid search instead of just text search?,04-evaluation/lessons/04-search-evaluation.md
+How do you turn a list of relevant search results into a hit rate score?,04-evaluation/lessons/05-search-metrics.md
+What’s the difference between hit rate and mean reciprocal rank when judging search quality?,04-evaluation/lessons/05-search-metrics.md
+Why does the MRR formula use the document’s rank plus one instead of just the rank?,04-evaluation/lessons/05-search-metrics.md
+"If the correct document shows up in the second spot, what score does that query get in MRR?",04-evaluation/lessons/05-search-metrics.md
+Why can a high hit rate still mean the relevant result is too far down the list?,04-evaluation/lessons/05-search-metrics.md
+How do you use hit rate and MRR to pick the best search settings instead of just guessing?,04-evaluation/lessons/06-search-tuning.md
+"What happened when the question field boost was increased, and which boost value worked best on that dataset?",04-evaluation/lessons/06-search-tuning.md
+"How can you tune question, answer, and section weights together with a grid search?",04-evaluation/lessons/06-search-tuning.md
+"What weight combination did the evaluation suggest as the best for retrieval, and why was it surprising?",04-evaluation/lessons/06-search-tuning.md
+"Why does the lesson say returning 5 search results is a good default, and what is the tradeoff if you increase top-K?",04-evaluation/lessons/06-search-tuning.md
+Why is checking retrieval alone not enough when evaluating a RAG system?,04-evaluation/lessons/11-evaluation-intro.md
+What parts of the full RAG pipeline can cause a bad final answer?,04-evaluation/lessons/11-evaluation-intro.md
+How do you evaluate the answer quality of a RAG or agent system with another model?,04-evaluation/lessons/11-evaluation-intro.md
+"What is meant by using an LLM as a judge, and what does it decide on?",04-evaluation/lessons/11-evaluation-intro.md
+"For agents, what should you inspect besides the final response when judging performance?",04-evaluation/lessons/11-evaluation-intro.md
+"How do you evaluate the whole RAG system, not just whether search finds the right document?",04-evaluation/lessons/12-rag-answers.md
+"What do A, Q, and A' mean in the question-generation and answer-generation workflow?",04-evaluation/lessons/12-rag-answers.md
+Why is this still considered offline evaluation if the model is generating new answers?,04-evaluation/lessons/12-rag-answers.md
+How do you run RAG for each ground-truth question and store both the model answer and the original FAQ answer?,04-evaluation/lessons/12-rag-answers.md
+How can you process all the evaluation questions in parallel and save the final results to a CSV file?,04-evaluation/lessons/12-rag-answers.md
+How does using another LLM help judge whether a RAG answer is good enough?,04-evaluation/lessons/13-llm-as-judge.md
+What information do you need for the offline evaluation setup in this lesson?,04-evaluation/lessons/13-llm-as-judge.md
+Why does the judge compare the generated answer to the original FAQ answer instead of checking for exact wording?,04-evaluation/lessons/13-llm-as-judge.md
+"What fields does the answer-evaluation output return, and what is each one used for?",04-evaluation/lessons/13-llm-as-judge.md
+How do you run this judge over all the records and then inspect the failures?,04-evaluation/lessons/13-llm-as-judge.md
+How do you evaluate an agent answer if you want to check both the final reply and the tool use behind it?,04-evaluation/lessons/14-agent-evaluation.md
+What exactly gets stored as the agent trajectory in this evaluation setup?,04-evaluation/lessons/14-agent-evaluation.md
+"How is the FAQ search tool defined for the agent, and what search settings does it use?",04-evaluation/lessons/14-agent-evaluation.md
+What fields are included in each agent result record before saving it to CSV?,04-evaluation/lessons/14-agent-evaluation.md
+"When judging agent runs, what makes a search trajectory look reasonable or not?",04-evaluation/lessons/14-agent-evaluation.md
+"What are the three layers of evaluation covered in this module, and what does each one measure?",04-evaluation/lessons/15-next-steps.md
+"Why do you need to rerun evaluation every time you change prompts, models, or search settings?",04-evaluation/lessons/15-next-steps.md
+How should you move from synthetic test data to real user data when evaluating an app?,04-evaluation/lessons/15-next-steps.md
+What evaluation tools or frameworks does the lesson recommend for RAG or LLM apps?,04-evaluation/lessons/15-next-steps.md
+What are the main ways to monitor a deployed system after it goes live?,04-evaluation/lessons/15-next-steps.md
+"Why isn’t offline evaluation enough once the app is live, and what extra things do we need to measure?",05-monitoring/lessons/01-intro.md
+"What does monitoring mean in a RAG app, in simple terms?",05-monitoring/lessons/01-intro.md
+Which kinds of data should we log for each user question to track how the system is doing?,05-monitoring/lessons/01-intro.md
+What parts do we need to build to collect and show these live metrics?,05-monitoring/lessons/01-intro.md
+"Do the same monitoring ideas also work for agents, or is this only for RAG?",05-monitoring/lessons/01-intro.md
+What does the lesson use as the first thing to monitor before adding any observability tools?,05-monitoring/lessons/02-assistant-setup.md
+"How is the course-question assistant built, and what are the three main steps in its RAG flow?",05-monitoring/lessons/02-assistant-setup.md
+What are `ingest.py` and `rag_helper.py` used for in this setup?,05-monitoring/lessons/02-assistant-setup.md
+"Why does the assistant load environment variables from a `.env` file, and which package is added for that?",05-monitoring/lessons/02-assistant-setup.md
+"How do you run the assistant from the terminal, and why does the lesson suggest adding a `Makefile` target?",05-monitoring/lessons/02-assistant-setup.md
+How do I put a simple web front end on top of the command-line assistant so I can type questions in a browser?,05-monitoring/lessons/03-chat-app.md
+"What library does the lesson use to build the chat UI, and why is it a good fit for this project?",05-monitoring/lessons/03-chat-app.md
+"What does the example `app.py` do when someone clicks the Ask button, from getting the input to showing the reply?",05-monitoring/lessons/03-chat-app.md
+"How do I start the Streamlit app from the terminal, and why does the lesson also add a Makefile shortcut?",05-monitoring/lessons/03-chat-app.md
+"What can I ask the assistant in the browser once the app is running, and what kind of usage details are still missing at this point?",05-monitoring/lessons/03-chat-app.md
+"How do you record the time, token usage, and cost for each LLM call in the RAG app?",05-monitoring/lessons/04-metrics.md
+Why does the lesson use a dataclass for call data instead of just a plain dictionary?,05-monitoring/lessons/04-metrics.md
+How is the cost of a model response calculated from input and output tokens?,05-monitoring/lessons/04-metrics.md
+What changes are needed in the RAG class so it stores the latest call’s metrics without changing what it returns?,05-monitoring/lessons/04-metrics.md
+"How can the Streamlit chat page show the response time, token counts, and cost after each answer?",05-monitoring/lessons/04-metrics.md
+"Why do we store conversations in PostgreSQL instead of keeping the metrics only in memory, and why is Postgres a good fit here?",05-monitoring/lessons/05-database.md
+"Why do the PostgreSQL container and Grafana have to be on the same Docker network, and what does the Docker setup look like?",05-monitoring/lessons/05-database.md
+"What columns does the conversations table keep, and why are course and a timezone-aware timestamp included?",05-monitoring/lessons/05-database.md
+"Why does the save query use RETURNING id, and why is the user’s raw question stored separately from the prompt sent to the model?",05-monitoring/lessons/05-database.md
+"How is the database initialization script written so it can create or drop the table, and when should you run it again?",05-monitoring/lessons/05-database.md
+How do I read saved chat records back from PostgreSQL in this project?,05-monitoring/lessons/06-querying.md
+Why does the lesson turn each database row into an `LLMCallRecord` instead of using the tuple directly?,05-monitoring/lessons/06-querying.md
+What columns does the query select when it loads conversations from the database?,05-monitoring/lessons/06-querying.md
+"How many recent conversations does `get_conversations` return by default, and how can that be changed?",05-monitoring/lessons/06-querying.md
+"Why does the lesson order the results by time, and what faster option is mentioned for a bigger table?",05-monitoring/lessons/06-querying.md
+"What stats does the dashboard calculate from the conversations table, and how are they grouped in the app?",05-monitoring/lessons/07-streamlit-dashboard.md
+How do you add a simple analytics page in Streamlit for this project without using Grafana yet?,05-monitoring/lessons/07-streamlit-dashboard.md
+"Why does the lesson use Postgres instead of SQLite for the dashboard setup, even though SQLite would work for a small app?",05-monitoring/lessons/07-streamlit-dashboard.md
+"How does the dashboard show trends over time for cost and response time, and what data does it load for those charts?",05-monitoring/lessons/07-streamlit-dashboard.md
+What command do you use to run the Streamlit dashboard on a different port when 8501 is already occupied?,05-monitoring/lessons/07-streamlit-dashboard.md
+"Why do we add thumbs-up and thumbs-down feedback if we already track response time, token usage, and cost?",05-monitoring/lessons/08-user-feedback.md
+"How is user feedback useful for improving the evaluation judge, and what kind of data does it provide?",05-monitoring/lessons/08-user-feedback.md
+"What columns should the feedback table have, and why do we keep a source field in it?",05-monitoring/lessons/08-user-feedback.md
+How do you save a feedback click from the Streamlit app so it is linked to the right conversation?,05-monitoring/lessons/08-user-feedback.md
+Why does the app store the conversation id in session state before showing the rating buttons?,05-monitoring/lessons/08-user-feedback.md
+How does an online judge for RAG differ from the offline evaluation setup in the earlier module?,05-monitoring/lessons/09-built-in-judge.md
+"What structured output does the relevance judge return, and why include an explanation field at all?",05-monitoring/lessons/09-built-in-judge.md
+How do you wire the judge into the app so each answer gets scored and stored in the database?,05-monitoring/lessons/09-built-in-judge.md
+Why does the lesson suggest using a retry wrapper around the judge call instead of calling the model once?,05-monitoring/lessons/09-built-in-judge.md
+"What are some practical cautions for using this kind of judge in a real system, like latency, cost, and sampling?",05-monitoring/lessons/09-built-in-judge.md
+How do I add judge relevance counts and user thumbs up/down to the Streamlit dashboard?,05-monitoring/lessons/10-feedback-dashboard.md
+What SQL query is used to get the judge’s relevance breakdown from the feedback table?,05-monitoring/lessons/10-feedback-dashboard.md
+How does the lesson compute thumbs up and thumbs down from user feedback scores?,05-monitoring/lessons/10-feedback-dashboard.md
+Which new functions need to be imported into the dashboard code for feedback stats?,05-monitoring/lessons/10-feedback-dashboard.md
+Why does the dashboard still look empty after adding feedback panels?,05-monitoring/lessons/10-feedback-dashboard.md
+How can I create fake conversation data so my dashboard has enough volume to show useful charts?,05-monitoring/lessons/11-synthetic-data.md
+"What does the script use to build a fake LLM call record, and which fields does it fill in?",05-monitoring/lessons/11-synthetic-data.md
+"How are thumbs-up and thumbs-down scores generated in this example, and why are there more positive ones?",05-monitoring/lessons/11-synthetic-data.md
+"When does the script add judge feedback, and what does that feedback contain?",05-monitoring/lessons/11-synthetic-data.md
+How do I run the data generator so it keeps adding new conversations every second?,05-monitoring/lessons/11-synthetic-data.md
+Why would I use Grafana instead of just keeping the Streamlit dashboard for this project?,05-monitoring/lessons/12-grafana.md
+How do you start Grafana in Docker so it can see the same PostgreSQL database and keep dashboards after a restart?,05-monitoring/lessons/12-grafana.md
+What do I need to enter when adding PostgreSQL as a Grafana data source?,05-monitoring/lessons/12-grafana.md
+"How do the SQL queries in Grafana use time filters and time bucketing for charts like response time, token usage, and cost?",05-monitoring/lessons/12-grafana.md
+"Which panel types does the lesson use for model counts, relevance breakdown, user votes, and recent conversations?",05-monitoring/lessons/12-grafana.md
+"Why would I use Docker Compose instead of starting PostgreSQL, Grafana, and the app one at a time?",05-monitoring/lessons/13-docker-compose.md
+"What services are included in the Compose setup, and how do they connect to each other?",05-monitoring/lessons/13-docker-compose.md
+"What does the Streamlit Dockerfile do in this project, and why does it need its own image?",05-monitoring/lessons/13-docker-compose.md
+Which environment settings belong in the .env file for this setup?,05-monitoring/lessons/13-docker-compose.md
+"How do you bring the whole stack up, initialize the database, and shut everything down again?",05-monitoring/lessons/13-docker-compose.md
+What were the main things added to the RAG app to help track how it behaves in real use?,05-monitoring/lessons/14-next-steps.md
+Why would someone choose a monitoring framework like Langfuse or Pydantic Logfire instead of wiring everything up themselves?,05-monitoring/lessons/14-next-steps.md
+What problems show up when you take this logging and evaluation setup to production?,05-monitoring/lessons/14-next-steps.md
+"Why is OpenTelemetry mentioned here, and what role does it play in this kind of system?",05-monitoring/lessons/14-next-steps.md
+What are some good follow-up projects to try after the RAG monitoring lesson?,05-monitoring/lessons/14-next-steps.md
+"What are the two main stages of a RAG system, and what happens in each one?",06-best-practices/lessons/01-intro.md
+Why do improvements to retrieval matter so much in a RAG setup?,06-best-practices/lessons/01-intro.md
+What are the five retrieval tricks mentioned in this lesson?,06-best-practices/lessons/01-intro.md
+Why does the lesson say hybrid search and reranking are the main things to focus on here?,06-best-practices/lessons/01-intro.md
+How can metadata like titles or dates help improve search results in RAG?,06-best-practices/lessons/01-intro.md
+How does hybrid search combine semantic search with keyword matching?,06-best-practices/lessons/02-hybrid-search.md
+What does the alpha value do in the weighted hybrid search score?,06-best-practices/lessons/02-hybrid-search.md
+How does reciprocal rank fusion decide which document should rank higher?,06-best-practices/lessons/02-hybrid-search.md
+What is the role of the k parameter in reciprocal rank fusion?,06-best-practices/lessons/02-hybrid-search.md
+How do you combine keyword search and vector search in the hybrid_search function?,06-best-practices/lessons/02-hybrid-search.md
+"Why might the document that looks most relevant in vector search not be returned first, and what does reranking do about it?",06-best-practices/lessons/03-reranking.md
+"What is reciprocal rank fusion, and how does it combine results from keyword and vector search?",06-best-practices/lessons/03-reranking.md
+"How does Elasticsearch use RRF natively, and why would the free tier fail if you try it?",06-best-practices/lessons/03-reranking.md
+"If I want to do RRF without Elasticsearch's built-in feature, what is the basic manual approach?",06-best-practices/lessons/03-reranking.md
+"Did adding RRF actually improve search quality in the evaluation, and if so by how much?",06-best-practices/lessons/03-reranking.md
+How do I use LangChain to do the same hybrid search as before with Elasticsearch?,06-best-practices/lessons/04-langchain.md
+What packages do I need to install to work with LangChain and Elasticsearch in this lesson?,06-best-practices/lessons/04-langchain.md
+"How is the hybrid search query built when using the retriever, and what parts does it combine?",06-best-practices/lessons/04-langchain.md
+What does `ElasticsearchRetriever.from_es_params()` need in order to create the retriever?,06-best-practices/lessons/04-langchain.md
+"Does switching to LangChain change the actual Elasticsearch query, or is it mainly for cleaner code and easier chaining with LLMs?",06-best-practices/lessons/04-langchain.md
+How does combining vector search with keyword search help retrieval in a RAG system?,06-best-practices/lessons/05-next-steps.md
+"What is reranking, and why can a simple RRF approach make results better?",06-best-practices/lessons/05-next-steps.md
+"Does LangChain change how Elasticsearch queries work, or just the way you call them?",06-best-practices/lessons/05-next-steps.md
+What other retrieval trick uses small chunks for embedding but bigger surrounding text for the answer?,06-best-practices/lessons/05-next-steps.md
+How can metadata or query rewriting improve search before the final ranking step?,06-best-practices/lessons/05-next-steps.md
+"What is the end-to-end project in this module building, and what kind of questions should it answer for users?",07-project-example/lessons/01-intro.md
+"How do you set up the fitness assistant project from scratch, including the main Python packages and environment file?",07-project-example/lessons/01-intro.md
+"How is the exercise dataset created if there is no real FAQ data, and what model is used to force the output into a structured format?",07-project-example/lessons/01-intro.md
+"What fields are stored for each exercise, and how does the search index get built from the CSV data?",07-project-example/lessons/01-intro.md
+"How does the full RAG pipeline work in this example, from retrieving exercises to generating the final answer?",07-project-example/lessons/01-intro.md
+How do you check whether the retriever in a RAG app is actually working well?,07-project-example/lessons/02-evaluating-retrieval.md
+What should a solid README for this project include so someone can run it?,07-project-example/lessons/02-evaluating-retrieval.md
+How are the evaluation questions and their correct documents created for this exercise set?,07-project-example/lessons/02-evaluating-retrieval.md
+"Which metrics are used to score retrieval, and how are they calculated from the results?",07-project-example/lessons/02-evaluating-retrieval.md
+"How do you tune the field weights in search, and why do you split the data into validation and test sets?",07-project-example/lessons/02-evaluating-retrieval.md
+"How can I tell whether a RAG system is producing good answers, not just finding the right docs?",07-project-example/lessons/03-evaluating-rag.md
+What does the lesson suggest when you don’t have reference answers for every query in a RAG evaluation setup?,07-project-example/lessons/03-evaluating-rag.md
+"How does the LLM judge in this example score an answer, and what labels can it return?",07-project-example/lessons/03-evaluating-rag.md
+"Why does the example sample about 200 questions, and what happens after the answers are generated?",07-project-example/lessons/03-evaluating-rag.md
+How can the evaluation workflow be used to compare two models like gpt-5.4-mini and gpt-4o?,07-project-example/lessons/03-evaluating-rag.md
+How do you turn the notebook work into a real app with a separate ingestion step and an API?,07-project-example/lessons/04-interface.md
+"What does the ingestion script actually do with the CSV data, and when does that happen if the index is kept in memory?",07-project-example/lessons/04-interface.md
+What pieces of text from each exercise record get used to search and build the prompt for the model?,07-project-example/lessons/04-interface.md
+"How does the RAG function combine search results, the prompt, and the OpenAI call, and what info does it return besides the answer?",07-project-example/lessons/04-interface.md
+"How is the Flask endpoint for asking a question set up, and what happens if the request body does not include a question?",07-project-example/lessons/04-interface.md
+How does the system score each generated reply for relevance inside the RAG pipeline?,07-project-example/lessons/05-monitoring.md
+"What database tables are created to store chats and user ratings, and what columns do they keep?",07-project-example/lessons/05-monitoring.md
+How does the API handle a new question and save the response to the database?,07-project-example/lessons/05-monitoring.md
+What checks does the feedback endpoint do before it stores a thumbs up or thumbs down?,07-project-example/lessons/05-monitoring.md
+"What services are included in the Docker Compose setup, and how are the app and database wired together?",07-project-example/lessons/05-monitoring.md
+"What kinds of fixes were added after the video was recorded, especially around logging and Grafana setup?",07-project-example/lessons/06-summary.md
+"About how much did the whole project cost in OpenAI API usage, and where did most of that spending go?",07-project-example/lessons/06-summary.md
+What advice does the lesson give for starting a RAG project if you want to keep it manageable?,07-project-example/lessons/06-summary.md
+"If I don’t have real data for a course project, is it okay to use synthetic data instead?",07-project-example/lessons/06-summary.md
+What are the main pieces included in the final fitness assistant project at the end of the course?,07-project-example/lessons/06-summary.md
+How do you handle retrieval when your source data is a bunch of separate articles instead of FAQ pairs?,07-project-example/lessons/07-chunking.md
+"If I only have one long transcript or PDF, what’s the recommended way to break it up for search?",07-project-example/lessons/07-chunking.md
+"For books or other really long content, should I chunk the whole thing the same way as an article, or treat it differently?",07-project-example/lessons/07-chunking.md
+How should images and slide decks be turned into something you can embed and retrieve?,07-project-example/lessons/07-chunking.md
+"What is semantic or logical chunking, and why is it often better than just splitting by length or paragraphs?",07-project-example/lessons/07-chunking.md
